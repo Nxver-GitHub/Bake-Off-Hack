@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.duckdb*
+*.db
+*.parquet
+*.csv
+*.jsonl
+data/
+state/
+.DS_Store
