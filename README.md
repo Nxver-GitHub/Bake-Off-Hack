@@ -20,6 +20,10 @@ The venue leaderboard at **Day 285 of 365**, with **Big Back Bakery in third pla
 
 The Big Back Bakery player card, displaying **$39,264 profit since takeover**. The two images capture different moments; their displayed amounts are snapshots rather than a single final score.
 
+## Files used by the live agent
+
+The [live-session archive](playbook/live-session/README.md) includes the original operator charter, redacted event rules, the consulted data-map template, and the operations and growth analyst prompts. Each inclusion has evidence from the live-session record; the archive explains the type of evidence and the limits of what it establishes. The `/deep-research` and `/grill-me` skill definitions and other preparation-only materials are not included.
+
 ## Included code
 
 | File | Purpose |
