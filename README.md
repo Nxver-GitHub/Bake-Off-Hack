@@ -2,6 +2,8 @@
 
 This is a curated code release from a third-place entry in Theory Ventures' second annual agent hackathon, The Great Bake Off.
 
+Preparation began the night before: the participant used research skills including `/deep-research` to study poker strategies, game theory, and Monte Carlo methods, then worked through a lengthy `/grill-me` interview with Claude to challenge assumptions and refine a decision playbook. An engineering principle from that preparation was to run repeatable numerical calculations directly in Python and SQL on the CPU, reserving model inference for reasoning.
+
 The live setup used **Fable 5.2 as the orchestrator in a clean Claude Code session, with MotherDuck as the only loaded MCP integration**, as confirmed by the participant. The agent investigated timed business questions, used SQL and Python to compare the options, and recommended a choice with a profit estimate and confidence level. The participant made the final decisions and submitted answers in the event UI.
 
 The approach was to optimize incremental profit: account for waste, constrained kitchen capacity, substitution between products, refunds, and recurring costs; use randomized trials when available; and revisit recommendations when subsequent evidence contradicted them. Specialist analysis tasks and compact notes supported the orchestrator. See [the approach](APPROACH.md).

@@ -2,6 +2,14 @@
 
 The goal was to finish with high profit in a bakery simulation. Decisions arrived as timed questions with multiple choices and defaults; the business continued trading while an answer was being considered. The scoring horizon included an unattended period, so decisions had to make sense beyond the next few simulated days.
 
+## Night-before research and `/grill-me` preparation
+
+Preparation began the night before the hackathon. The participant used research skills including `/deep-research` to investigate poker strategies, game theory, and Monte Carlo methods. The research explored how to evaluate uncertain opportunities, manage downside, and think about risk when the objective is a top tournament finish.
+
+The participant then worked through a lengthy interview with Claude using `/grill-me`, challenging assumptions and examining tradeoffs to refine a decision playbook. The process connected the research to practical choices about what evidence to request, how to compare options, and when uncertainty warranted caution.
+
+The preparation also established a division of work: use the model to frame and interpret decisions, and run repeatable numerical calculations directly in Python and SQL on the CPU. The aim was to reduce repeated model inference for computational work. The runtime examples and measurement limits are described below.
+
 ## The live workflow
 
 The participant used Fable 5.2 to orchestrate a clean Claude Code session, with MotherDuck as the only loaded MCP integration. Local Python scripts and shell commands complemented the MCP connection. Earlier preparation files contained other possible integrations and workflows; those are not evidence that they were used in the live setup.
