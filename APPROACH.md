@@ -1,5 +1,7 @@
 # Approach to the hackathon
 
+**Surya Pugazhenthi — 3rd Place overall**
+
 The goal was to finish with high profit in a bakery simulation. Decisions arrived as timed questions with multiple choices and defaults; the business continued trading while an answer was being considered. The scoring horizon included an unattended period, so decisions had to make sense beyond the next few simulated days.
 
 ## Night-before research and `/grill-me` preparation

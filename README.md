@@ -1,6 +1,8 @@
 # The Great Bake Off: bakery decision agent
 
-This is a curated code release from a third-place entry in Theory Ventures' second annual agent hackathon, The Great Bake Off.
+**Surya Pugazhenthi — 3rd Place overall**
+
+This is a curated code release from Surya's entry in Theory Ventures' second annual agent hackathon, The Great Bake Off.
 
 Preparation began the night before: the participant used research skills including `/deep-research` to study poker strategies, game theory, and Monte Carlo methods, then worked through a lengthy `/grill-me` interview with Claude to challenge assumptions and refine a decision playbook. An engineering principle from that preparation was to run repeatable numerical calculations directly in Python and SQL on the CPU, reserving model inference for reasoning.
 
@@ -41,6 +43,6 @@ For continuous mirroring, omit `--once`. Stop the loop with Ctrl-C. This is a tr
 
 ## Publication boundaries
 
-This release excludes event datasets, query results, customer records, participant/share identifiers, credentials, raw conversations, runtime state, notification hooks, local permission settings, and the original Git history. It does not contain live event access or a write interface to the simulation. Public documentation describes methods without reproducing event records or answer packs.
+This release excludes event datasets, query results, customer records, private event/share identifiers, credentials, raw conversations, runtime state, notification hooks, local permission settings, and the original Git history. It does not contain live event access or a write interface to the simulation. Public documentation describes methods without reproducing event records or answer packs.
 
 The publication edition requires an explicit share configuration, quotes SQL identifiers and string literals, attaches the remote share read-only, and uses local status messages instead of external notifications. See [release notes](RELEASE_NOTES.md).
