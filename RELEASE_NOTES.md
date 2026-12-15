@@ -2,7 +2,7 @@
 
 This repository was built from an explicit file allowlist in a separate directory. Its initial commit has no parents from the original workspace.
 
-Included: four Python tools, pinned dependency requirements, a blank environment template, and newly written method documentation. Numerical CLI examples use invented inputs.
+Included: four Python tools, pinned dependency requirements, a blank environment template, newly written method documentation, and two event images supplied by Surya for publication. The images are copied unchanged and captioned as snapshots from different moments. Their PNG metadata contains only color-space and image-dimension tags. Numerical CLI examples use invented inputs.
 
 Excluded: databases and exports, runtime state, event/share identifiers and account references, raw decision logs, raw conversations, local MCP and permission configuration, original history, notification hooks, and unused provider adapters.
 

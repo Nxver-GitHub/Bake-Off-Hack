@@ -10,6 +10,16 @@ The live setup used **Fable 5.2 as the orchestrator in a clean Claude Code sessi
 
 The approach was to optimize incremental profit: account for waste, constrained kitchen capacity, substitution between products, refunds, and recurring costs; use randomized trials when available; and revisit recommendations when subsequent evidence contradicted them. Specialist analysis tasks and compact notes supported the orchestrator. See [the approach](APPROACH.md).
 
+## Big Back Bakery at the event
+
+![Venue leaderboard at Day 285 of 365, showing Big Back Bakery in third place](assets/leaderboard-day-285.png)
+
+The venue leaderboard at **Day 285 of 365**, with **Big Back Bakery in third place**.
+
+![Big Back Bakery player card displaying Apprentice and $39,264 profit since takeover](assets/big-back-bakery-card.png)
+
+The Big Back Bakery player card, displaying **$39,264 profit since takeover**. The two images capture different moments; their displayed amounts are snapshots rather than a single final score.
+
 ## Included code
 
 | File | Purpose |
@@ -43,6 +53,6 @@ For continuous mirroring, omit `--once`. Stop the loop with Ctrl-C. This is a tr
 
 ## Publication boundaries
 
-This release excludes event datasets, query results, customer records, private event/share identifiers, credentials, raw conversations, runtime state, notification hooks, local permission settings, and the original Git history. It does not contain live event access or a write interface to the simulation. Public documentation describes methods without reproducing event records or answer packs.
+The two event images above were supplied by Surya for publication. Apart from those images, this release excludes event datasets, query results, customer records, private event/share identifiers, credentials, raw conversations, runtime state, notification hooks, local permission settings, and the original Git history. It does not contain live event access or a write interface to the simulation. Public documentation describes methods without reproducing event records or answer packs.
 
 The publication edition requires an explicit share configuration, quotes SQL identifiers and string literals, attaches the remote share read-only, and uses local status messages instead of external notifications. See [release notes](RELEASE_NOTES.md).
